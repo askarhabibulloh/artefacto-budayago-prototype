@@ -1,0 +1,239 @@
+/* ArteFacto Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #F5F2E9;
+    color: #4B3B2E;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Heading Styles */
+h1 {
+    color: #8B4513; /* Saddle brown */
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #4B3B2E; /* Deep brown */
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+h3 {
+    color: #8B4513;
+    margin: 20px 0 10px 0;
+    font-size: 1.3rem;
+}
+
+/* Buttons */
+.btn-primary, .btn-secondary, .btn-capture, .btn-analyze {
+    border: none;
+    padding: 15px 25px;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 200px;
+}
+
+.btn-primary {
+    background-color: #B19072;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #8B4513;
+    color: white;
+}
+
+.btn-capture, .btn-analyze {
+    background-color: #D2691E;
+    color: white;
+    margin-top: 15px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+
+/* Upload Section */
+.upload-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+/* Camera Section */
+.camera-section {
+    margin: 20px 0;
+}
+
+.camera-select {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 2px solid #B19072;
+    border-radius: 8px;
+    background: white;
+}
+
+video {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border: 3px solid #B19072;
+    border-radius: 15px;
+    margin: 15px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.file-input {
+    width: 100%;
+    max-width: 300px;
+    margin: 15px 0;
+    padding: 12px;
+    border: 2px solid #B19072;
+    border-radius: 8px;
+    background: white;
+}
+
+canvas {
+    display: none;
+}
+
+/* Image Styling */
+img {
+    border: 2px solid #B19072;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Layout Styling */
+#cameraSelect {
+    margin-bottom: 15px;
+}
+
+form {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.8);
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+p {
+    margin: 15px 20px;
+    font-size: 1rem;
+    max-width: 800px;
+}
+
+/* Result page specific styles */
+.artifact-info {
+    background-color: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.confidence {
+    background-color: #8B4513;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+.description {
+    margin: 20px 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .upload-section {
+        flex-direction: column;
+    }
+    
+    .btn-primary, .btn-secondary, .btn-capture, .btn-analyze {
+        width: 100%;
+        max-width: none;
+        padding: 18px;
+        font-size: 1.1rem;
+    }
+    
+    video {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .description {
+        font-size: 0.9rem;
+    }
+}
+
+form {
+    margin: 20px 0;
+}
+
+/* Result page */
+.artifact-info {
+    background-color: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+img {
+    border: 3px solid #B19072;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    max-width: 100%;
+    height: auto;
+}

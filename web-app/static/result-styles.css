@@ -1,0 +1,119 @@
+/* Result Page Styles */
+.result-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px 0;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.artifact-image {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+.artifact-name {
+    color: #8B4513;
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+}
+
+.artifact-details {
+    text-align: left;
+}
+
+.info-section {
+    margin-bottom: 25px;
+    padding: 15px;
+    background: #F9F7F4;
+    border-radius: 12px;
+    border-left: 4px solid #B19072;
+}
+
+.info-section h3 {
+    color: #8B4513;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+.function-item {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.function-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.function-item strong {
+    color: #8B4513;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.function-item p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.error-card {
+    background: #FFE6E6;
+    border: 2px solid #FF6B6B;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+    color: #D63031;
+}
+
+.no-info {
+    color: #666;
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+}
+
+.btn-back {
+    background: #8B4513;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 250px;
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    background: #A0522D;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+    .result-card {
+        padding: 20px 15px;
+        margin: 15px 0;
+    }
+    
+    .artifact-name {
+        font-size: 1.3rem;
+    }
+    
+    .info-section {
+        padding: 12px;
+        margin-bottom: 20px;
+    }
+    
+    .artifact-image {
+        max-width: 100%;
+    }
+}
